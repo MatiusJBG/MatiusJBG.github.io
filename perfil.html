@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perfil | Matias Morales</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #22d3ee;
+      --accent2: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% 10%, #111827 0%, #0b1020 40%, var(--bg) 100%);
+      color: var(--text);
+    }
+    .container {
+      max-width: 920px; margin: 0 auto; padding: 2.5rem 1.25rem;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 2rem; box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+    }
+    header {
+      display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;
+    }
+    .avatar {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: conic-gradient(from 180deg, var(--accent), var(--accent2), var(--accent));
+      box-shadow: 0 8px 24px rgba(34, 211, 238, 0.3);
+    }
+    h1 { font-size: 1.85rem; margin: 0; letter-spacing: 0.2px; }
+    p.lead { margin: 0.25rem 0 0.75rem; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .badge {
+      font-size: 0.85rem; padding: 0.35rem 0.6rem; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.06);
+    }
+    section { margin-top: 1.75rem; }
+    h2 { font-size: 1.2rem; margin: 0 0 0.75rem; color: #f1f5f9; }
+    ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+    li { margin: 0.4rem 0; color: var(--text); }
+    .grid {
+      display: grid; gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .contact a {
+      color: var(--text); text-decoration: none;
+      border-bottom: 1px dashed rgba(255,255,255,0.25);
+    }
+    .footer {
+      margin-top: 2rem; font-size: 0.9rem; color: var(--muted);
+    }
+    .actions { display: flex; gap: 0.75rem; margin-top: 1rem; }
+    .btn {
+      display: inline-block; padding: 0.5rem 0.9rem; border-radius: 10px;
+      background: rgba(34, 211, 238, 0.15); color: var(--text);
+      border: 1px solid rgba(34, 211, 238, 0.6);
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(34, 211, 238, 0.25); background: rgba(34, 211, 238, 0.25); }
+    .btn.secondary {
+      background: rgba(167, 139, 250, 0.15); border-color: rgba(167, 139, 250, 0.6);
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: #f8fafc; color: #0f172a; }
+      .card { background: #ffffff; border-color: #e5e7eb; }
+      h2 { color: #0f172a; }
+      .badge { background: #f1f5f9; border-color: #e5e7eb; color: #0f172a; }
+      .contact a { color: #0f172a; border-color: #cbd5e1; }
+      .footer { color: #475569; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <header>
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <h1>Matias Morales</h1>
+          <p class="lead">Estudiante de Ingeniería de Software | Desarrollo Web | Buenas prácticas y documentación</p>
+          <div class="badges" aria-label="Tecnologías principales">
+            <span class="badge">Java</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">React</span>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="mailto:benjaaigaje01@gmail.com">Contactar</a>
+            <a class="btn secondary" href="https://github.com/MatiasMorales" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <h2>Resumen</h2>
+        <p>
+          Soy estudiante de Ingeniería de Software, enfocado en desarrollo web con tecnologías modernas.
+          Me motiva construir interfaces limpias, escribir código mantenible y dejar trazabilidad a través de documentación clara.
+          Busco oportunidades para aprender, colaborar y aportar soluciones simples a problemas reales.
+        </p>
+      </section>
+
+      <section>
+        <h2>Tecnologías y herramientas</h2>
+        <div class="grid">
+          <div>
+            <ul>
+              <li><strong>Lenguajes:</strong> Java, JavaScript</li>
+              <li><strong>Frontend:</strong> React, HTML, CSS</li>
+              <li><strong>Intereses:</strong> buenas prácticas, arquitectura, documentación técnica</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li><strong>Flujo de trabajo:</strong> enfoque iterativo, versionado, pruebas básicas</li>
+              <li><strong>Aprendizaje:</strong> proyectos personales, retos y lectura de documentación oficial</li>
+              <li><strong>Colaboración:</strong> comunicación clara y responsabilidad en equipo</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Actualmente</h2>
+        <ul>
+          <li>Estudiando Ingeniería de Software.</li>
+          <li>Profundizando en desarrollo frontend y fundamentos backend.</li>
+          <li>Construyendo proyectos para fortalecer mi portafolio.</li>
+        </ul>
+      </section>
+
+      <section class="contact">
+        <h2>Contacto</h2>
+        <ul>
+          <li><strong>Correo:</strong> <a href="mailto:benjaaigaje01@gmail.com">benjaaigaje01@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/MatiasMorales" target="_blank" rel="noopener">github.com/MatiasMorales</a></li>
+        </ul>
+      </section>
+
+      <div class="footer">
+        <p>¿Te interesa colaborar? Escríbeme y revisa mis repositorios. Siempre abierto a aprender y construir en conjunto.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
